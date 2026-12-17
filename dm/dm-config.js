@@ -1,0 +1,1 @@
+window.DM_DEMO={"id":"hotel-03","name":"Ostro","niche":{"en":"Hotels & riads","fr":"Hôtels & riads","ar":"الفنادق ودور الضيافة"},"whatsapp":"212644490110","home":"https://www.digital-motion.ma/{lang}/work/#demos"};
