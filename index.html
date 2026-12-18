@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/ostro/
-  Source: https://github.com/8bsite/boutique-hotel-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hotel Ostro — eleven rooms on the harbour wall of Marina di Serra · Demo by Digital Motion</title>
 <meta name="description" content="Hotel Ostro is a boutique hotel of eleven rooms in a 1908 customs house on the harbour wall of Marina di Serra, where the sea keeps the hours.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hotel Ostro — eleven rooms on the harbour wall of Marina di Serra">
 <meta property="og:description" content="Hotel Ostro is a boutique hotel of eleven rooms in a 1908 customs house on the harbour wall of Marina di Serra, where the sea keeps the hours.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZpFjm.woff2" as="font" type="font/woff2" crossorigin>
@@ -155,10 +148,10 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">
+<style data-site-part="layers">
 @layer tokens, base, atoms, layout, sections, scenes;
 </style>
-<style data-8b-part="tokens">
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #f3efea;
@@ -176,7 +169,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 @layer base {
 @font-face { font-family: "Source Serif 4 Fallback"; src: local("Georgia"); font-weight: 100 549; size-adjust: 92.4%; ascent-override: 112.5%; descent-override: 36.8%; line-gap-override: 0%; }
 @font-face { font-family: "Host Grotesk Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 99.3%; ascent-override: 102.7%; descent-override: 32.2%; line-gap-override: 0%; }
@@ -195,12 +188,12 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
 .m-text { font-family: var(--font-1); font-size: 17px; font-weight: 400; line-height: 1.55; letter-spacing: 0; text-transform: none; font-style: normal; }
 .m-text-2 { font-family: var(--font-1); font-size: clamp(40px, 6.2vw, 96px); font-weight: 300; line-height: .95; letter-spacing: -.01em; text-transform: uppercase; font-style: normal; }
@@ -252,18 +245,18 @@ details[open] > .m-btn-3 .m-btn-3__icon::after { transform: rotate(0deg); }
 textarea.m-field__input { min-height: 96px; resize: vertical; }
 }
 </style>
-<style data-8b-part="layout">
+<style data-site-part="layout">
 @layer layout {
 .ph { position: relative; overflow: hidden; }
 .ph__in { position: absolute; inset: -7% 0; }
 .ph img { width: 100%; height: 100%; object-fit: cover; }
 }
 </style>
-<style data-8b-part="section:navigation">
+<style data-site-part="section:navigation">
 @layer sections {
 #navigation { position: fixed; inset: 0 0 auto 0; z-index: 50; pointer-events: none; }
 #navigation .nav__bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: start; padding: var(--space-1); transition: transform .5s cubic-bezier(.6, 0, .2, 1); }
-:root #navigation:where(#navigation[data-8b-hidden]) .nav__bar { transform: translateY(-140%); }
+:root #navigation:where(#navigation[data-site-hidden]) .nav__bar { transform: translateY(-140%); }
 #navigation .nav__bar > * { pointer-events: auto; }
 #navigation .nav__menu { justify-self: start; }
 #navigation .nav__book { justify-self: end; }
@@ -294,7 +287,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 }
 @layer base { #navigation :where(#menu[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
 </style>
-<style data-8b-part="section:opening">
+<style data-site-part="section:opening">
 @layer sections {
 #opening { --opening-win-w: clamp(150px, 16vw, 236px); --opening-win-h: clamp(108px, 17svh, 156px); --opening-gap: clamp(14px, 2.2svh, 24px); --opening-fs: min(8.4vw, 11.2svh); position: relative; color: var(--color-2); }
 #opening .opening__stage { position: absolute; top: 0; left: 0; z-index: 0; width: 100%; height: 100svh; pointer-events: none; }
@@ -327,7 +320,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 @keyframes opening-drift { from { transform: translate3d(-40px, 0, 0); } to { transform: translate3d(40px, 0, 0); } }
 }
 </style>
-<style data-8b-part="section:house">
+<style data-site-part="section:house">
 @layer sections {
 #house { padding: var(--space-2) var(--space-1); background: var(--color-1); }
 #house .house__title { max-width: 13ch; margin: 0 auto; text-align: center; }
@@ -347,7 +340,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:rooms">
+<style data-site-part="section:rooms">
 @layer sections {
 #rooms { position: relative; padding-top: var(--space-2); background: var(--color-1); }
 #rooms .rooms__lede { max-width: 25ch; margin: 0 auto clamp(40px, 7vh, 72px); padding: 0 var(--space-1); text-align: center; }
@@ -372,7 +365,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:hours">
+<style data-site-part="section:hours">
 @layer sections {
 #hours { padding-top: var(--space-2); overflow-x: clip; background: var(--color-1); color: var(--color-2); }
 #hours .hours__title { max-width: 12ch; margin: 0 auto clamp(40px, 7vh, 72px); padding: 0 var(--space-1); text-align: center; }
@@ -386,7 +379,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:table">
+<style data-site-part="section:table">
 @layer sections {
 #table { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--color-1); }
 #table .table__held { position: sticky; top: 0; height: 100svh; }
@@ -409,7 +402,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:sea">
+<style data-site-part="section:sea">
 @layer sections {
 #sea { padding: var(--space-2) var(--space-1); background: var(--color-1); }
 #sea .sea__title { max-width: 12ch; margin: 0 auto clamp(48px, 8vh, 88px); text-align: center; }
@@ -436,7 +429,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:harbour">
+<style data-site-part="section:harbour">
 @layer sections {
 #harbour { --harbour-cols: 5; padding: var(--space-2) var(--space-1); overflow-x: clip; background: var(--color-1); }
 #harbour .harbour__title { max-width: 12ch; margin: 0 auto; text-align: center; }
@@ -455,7 +448,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:faq">
+<style data-site-part="section:faq">
 @layer sections {
 #faq { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 48px clamp(32px, 6vw, 110px); padding: var(--space-2) var(--space-1); background: var(--color-1); }
 #faq .faq__intro { position: sticky; top: 120px; display: grid; gap: 26px; align-self: start; }
@@ -469,7 +462,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:guestbook">
+<style data-site-part="section:guestbook">
 @layer sections {
 #guestbook { padding: var(--space-2) var(--space-1); overflow-x: clip; background: var(--color-1); text-align: center; }
 #guestbook .guestbook__quote { font-size: clamp(34px, 9.2vw, 152px); line-height: .9; }
@@ -478,7 +471,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 #guestbook .guestbook__sign p { color: var(--color-4); }
 }
 </style>
-<style data-8b-part="section:contact">
+<style data-site-part="section:contact">
 @layer sections {
 #contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px clamp(32px, 6vw, 110px); padding: var(--space-2) var(--space-1); background: var(--color-1); }
 #contact .contact__intro { display: grid; align-content: start; gap: 30px; }
@@ -499,7 +492,7 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
 #footer { overflow-x: clip; padding: clamp(80px, 12vh, 140px) var(--space-1) var(--space-1); background: var(--color-1); color: var(--color-2); border-top: 1px solid color-mix(in srgb, var(--color-2) 14%, transparent); }
 #footer .footer__top { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 40px var(--space-1); align-items: start; }
@@ -518,29 +511,29 @@ textarea.m-field__input { min-height: 96px; resize: vertical; }
 }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power3-inout: linear(0, 0.002 12.5%, 0.0058 16.4%, 0.0123 19.8%, 0.0228 23.1%, 0.0371 26.1%, 0.0558 28.9%, 0.0788 31.5%, 0.0949 33%, 0.112 34.4%, 0.1314 35.8%, 0.1516 37.1%, 0.1739 38.4%, 0.1987 39.7%, 0.2239 40.9%, 0.2513 42.1%, 0.2812 43.3%, 0.3109 44.4%, 0.3429 45.5%, 0.3773 46.6%, 0.4426 48.5%, 0.5426 51.1%, 0.5927 52.5%, 0.648 54.2%, 0.7002 56%, 0.729 57.1%, 0.7558 58.2%, 0.8033 60.4%, 0.8451 62.7%, 0.8827 65.2%, 0.9004 66.6%, 0.9172 68.1%, 0.9317 69.6%, 0.945 71.2%, 0.9662 74.5%, 0.9816 78.1%, 0.9912 81.8%, 0.9971 86.2%, 0.9995 91.3%, 1); --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 8.3%, 0.3555 10.4%, 0.4165 12.6%, 0.4731 14.8%, 0.5277 17.1%, 0.578 19.4%, 0.626 21.8%, 0.6699 24.2%, 0.7097 26.6%, 0.7473 29.1%, 0.7824 31.7%, 0.8137 34.3%, 0.8425 37%, 0.8669 39.6%, 0.8884 42.2%, 0.9085 45%, 0.9258 47.8%, 0.9409 50.7%, 0.9544 53.8%, 0.9658 57%, 0.9752 60.3%, 0.9883 67.1%, 0.9961 75%, 0.9994 84.3%, 1); }
-[data-8b-motion~="aperture"] { animation-name: motion-aperture-clippath; animation-duration: 1.1s; animation-delay: 0s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="aperture"].is-in { animation-play-state: running; }
-[data-8b-motion~="aperture"] img { animation-name: motion-aperture-img-scale; animation-duration: 1.5s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="aperture"].is-in img { animation-play-state: running; }
-[data-8b-motion~="drift"] { view-timeline: --motion-drift block; view-timeline-inset: 0; }
-[data-8b-motion~="drift"] .ph__in { animation-name: motion-drift-ph-in-translate; animation-timeline: --motion-drift; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-site-motion~="aperture"] { animation-name: motion-aperture-clippath; animation-duration: 1.1s; animation-delay: 0s; animation-timing-function: var(--ease-power3-inout); animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="aperture"].is-in { animation-play-state: running; }
+[data-site-motion~="aperture"] img { animation-name: motion-aperture-img-scale; animation-duration: 1.5s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="aperture"].is-in img { animation-play-state: running; }
+[data-site-motion~="drift"] { view-timeline: --motion-drift block; view-timeline-inset: 0; }
+[data-site-motion~="drift"] .ph__in { animation-name: motion-drift-ph-in-translate; animation-timeline: --motion-drift; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
 @keyframes motion-aperture-clippath { 0% { clip-path: inset(34% 32%); } 99.998% { clip-path: inset(0%); } 100% { clip-path: none; } }
 @keyframes motion-aperture-img-scale { 0% { scale: 1.22; } 100% { scale: 1; } }
 @keyframes motion-drift-ph-in-translate { 0% { translate: 0px -6%; } 100% { translate: 0px 6%; } }
-[data-8b-motion~="tide"] > .line { animation-name: motion-tide-left; animation-duration: 1.1s; animation-delay: calc(var(--i) * .09s); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="tide"] > .line:nth-child(even) { animation-name: motion-tide-right; }
-[data-8b-motion~="tide"].is-in > .line { animation-play-state: running; }
+[data-site-motion~="tide"] > .line { animation-name: motion-tide-left; animation-duration: 1.1s; animation-delay: calc(var(--i) * .09s); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="tide"] > .line:nth-child(even) { animation-name: motion-tide-right; }
+[data-site-motion~="tide"].is-in > .line { animation-play-state: running; }
 @keyframes motion-tide-left { 0% { translate: max(-90px, -7vw) 0px; opacity: 0; } 100% { translate: 0px 0px; opacity: 1; } }
 @keyframes motion-tide-right { 0% { translate: min(90px, 7vw) 0px; opacity: 0; } 100% { translate: 0px 0px; opacity: 1; } }
-[data-8b-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
+[data-site-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
 }
 }
 </style>
-<style data-8b-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --opening-p { syntax: '<number>'; inherits: true; initial-value: 1; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer sections {
@@ -577,7 +570,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:rooms" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:rooms" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --rooms-a { syntax: '<number>'; inherits: false; initial-value: 0; }
 @property --rooms-b { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
@@ -618,7 +611,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:hours" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:hours" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
   #hours .hours__row { background: transparent; color: inherit; }
@@ -640,18 +633,18 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:table" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:table" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #table { timeline-scope: --table-col; }
 #table .table__col { view-timeline: --table-col block; view-timeline-inset: 0; }
 @media (min-width: 861px) {
-  #table .table__held [data-8b-motion~="drift"] .ph__in { animation-timeline: --table-col; animation-range: cover 0% cover calc(100vh + 100svh); }
+  #table .table__held [data-site-motion~="drift"] .ph__in { animation-timeline: --table-col; animation-range: cover 0% cover calc(100vh + 100svh); }
 }
 }
 }
 </style>
-<style data-8b-part="scene:sea" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:sea" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #sea { timeline-scope: --sea-t1, --sea-t2, --sea-t3; }
@@ -675,7 +668,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:harbour" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:harbour" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --harbour-near { syntax: '<number>'; inherits: true; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -685,7 +678,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:guestbook" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:guestbook" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --guestbook-row { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --guestbook-rows { syntax: '<number>'; inherits: true; initial-value: 1; }
 @property --guestbook-p { syntax: '<number>'; inherits: false; initial-value: 0; }
@@ -698,7 +691,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:footer" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:footer" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #footer .footer__mark { view-timeline: --footer-t1 block; view-timeline-inset: 0; animation-name: footer-p-footer-mark-clippath, footer-p-footer-mark-scale; animation-timeline: --footer-t1; animation-range: cover 0% cover calc(100% - 100vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
@@ -711,7 +704,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 <!-- navigation: fixed bar with a Menu button, the wordmark and a Book a room button; full-screen menu with eight links, address, phone and email -->
-<header id="navigation" class="nav" data-8b-section="navigation" data-8b-bar="hide" data-8b-bar-after="72px">
+<header id="navigation" class="nav" data-site-section="navigation" data-site-bar="hide" data-site-bar-after="72px">
   <div class="nav__bar">
     <button class="m-btn nav__menu" type="button" popovertarget="menu"><span class="m-btn__label">Menu</span></button>
     <a class="nav__logo" href="#opening" aria-label="Hotel Ostro, back to the top"><span class="nav__logo-word">Ostro</span></a>
@@ -723,7 +716,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       <button class="m-icon-btn menu__close" type="button" aria-label="Close the menu" popovertarget="menu" popovertargetaction="hide"><span class="m-icon-btn__bar"></span><span class="m-icon-btn__bar"></span></button>
     </div>
     <nav aria-label="Main">
-      <ul class="menu__list" data-8b-items>
+      <ul class="menu__list" data-site-items>
         <li><a class="m-text-2 m-link menu__link" href="#house" autofocus>The house</a></li>
         <li><a class="m-text-2 m-link menu__link" href="#rooms">Rooms</a></li>
         <li><a class="m-text-2 m-link menu__link" href="#hours">A day here</a></li>
@@ -734,12 +727,12 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <li><a class="m-text-2 m-link menu__link" href="#contact">Write to us</a></li>
       </ul>
     </nav>
-    <p class="menu__foot m-text-4"><span>Example Mole 1, Marina di Serra</span><a data-8b-placeholder="phone" class="m-link" href="tel:+390830000000">+39 0833 000 000</a><a data-8b-placeholder="email" class="m-link" href="mailto:stay@ostro.example">stay@ostro.example</a></p>
+    <p class="menu__foot m-text-4"><span>Example Mole 1, Marina di Serra</span><a data-site-placeholder="phone" class="m-link" href="tel:+390830000000">+39 0833 000 000</a><a data-site-placeholder="email" class="m-link" href="mailto:stay@ostro.example">stay@ostro.example</a></p>
   </div>
 </header>
 <main id="main">
 <!-- opening: a headline cut as a window over a photo of the bay; scrolling opens the window to the full frame, then a statement and three facts arrive on the view (animation: scene:opening) -->
-<section id="opening" class="opening" data-8b-section="opening">
+<section id="opening" class="opening" data-site-section="opening">
   <div class="opening__stage">
     <div class="opening__view">
       <div class="opening__zoom">
@@ -765,7 +758,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
   <div class="opening__second">
     <p class="m-text-3 opening__statement">Shutters open at seven. The boats come in at half past nine. Nothing else in the house keeps a schedule.</p>
-    <ul class="opening__facts m-text-4" data-8b-items>
+    <ul class="opening__facts m-text-4" data-site-items>
       <li>Eleven rooms, six over the open sea</li>
       <li>Breakfast until noon under the vaults</li>
       <li>Four minutes on foot from the ferry</li>
@@ -773,20 +766,20 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 <!-- house: a history of the building as three dated photos with captions, then two paragraphs -->
-<section id="house" class="house" data-8b-section="house">
-  <h2 class="m-text-2 house__title" data-8b-motion="tide" data-8b-split="lines">A customs house of 1908</h2>
+<section id="house" class="house" data-site-section="house">
+  <h2 class="m-text-2 house__title" data-site-motion="tide" data-site-split="lines">A customs house of 1908</h2>
   <p class="m-text-3 house__statement">For sixty years the Dogana weighed salt, wine and almonds at the end of the mole. We kept its vaults, its ledger shelves and the iron rings in the wall, and opened eleven rooms above them.</p>
-  <div class="house__ledger" data-8b-items data-8b-fixed="3">
+  <div class="house__ledger" data-site-items data-site-fixed="3">
     <figure class="house__entry">
-      <div class="ph" data-8b-motion="aperture drift"><div class="ph__in"><img src="https://images.unsplash.com/photo-1771454174712-d2c0cfb78244?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8b2xkJTIwc3RvbmUlMjBidWlsZGluZyUyMGhhcmJvdXIlMjB3YXRlcmZyb250fGVufDF8MHx8fDE3OTEzODEzMjl8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=650&amp;q=60" alt="Stone houses with tall chimneys on the harbour wall, boats moored in calm blue water" width="1600" height="1067" loading="lazy"></div></div>
+      <div class="ph" data-site-motion="aperture drift"><div class="ph__in"><img src="https://images.unsplash.com/photo-1771454174712-d2c0cfb78244?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8b2xkJTIwc3RvbmUlMjBidWlsZGluZyUyMGhhcmJvdXIlMjB3YXRlcmZyb250fGVufDF8MHx8fDE3OTEzODEzMjl8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=650&amp;q=60" alt="Stone houses with tall chimneys on the harbour wall, boats moored in calm blue water" width="1600" height="1067" loading="lazy"></div></div>
       <figcaption class="m-text-4">1908 · Built at the end of the mole to weigh what the boats carried</figcaption>
     </figure>
     <figure class="house__entry">
-      <div class="ph" data-8b-motion="aperture"><div class="ph__in"><img src="https://images.unsplash.com/photo-1790090511965-736351a10ef8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8dGVycmFjb3R0YSUyMGJlZHJvb20lMjBtZWRpdGVycmFuZWFufGVufDF8MHx8fDE3OTEzODEyNDF8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=580&amp;q=60" alt="The vaulted ground floor: two arched wooden doors in a plastered stone wall, terracotta tiles, a patch of sun" width="1600" height="1067" loading="lazy"></div></div>
+      <div class="ph" data-site-motion="aperture"><div class="ph__in"><img src="https://images.unsplash.com/photo-1790090511965-736351a10ef8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8dGVycmFjb3R0YSUyMGJlZHJvb20lMjBtZWRpdGVycmFuZWFufGVufDF8MHx8fDE3OTEzODEyNDF8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=580&amp;q=60" alt="The vaulted ground floor: two arched wooden doors in a plastered stone wall, terracotta tiles, a patch of sun" width="1600" height="1067" loading="lazy"></div></div>
       <figcaption class="m-text-4">1961 · Closed when the lorries took the coast road</figcaption>
     </figure>
     <figure class="house__entry">
-      <div class="ph" data-8b-motion="aperture"><div class="ph__in"><img src="https://images.unsplash.com/photo-1638456687252-e10829f12343?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8YmVkcm9vbSUyMHRlcnJhY290dGElMjBmbG9vcnxlbnwxfDB8fHwxNzkxMzgxMjkyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=550&amp;q=60" alt="A small barred window in a lime-plastered wall beside a terracotta parapet in low sun" width="1600" height="1186" loading="lazy"></div></div>
+      <div class="ph" data-site-motion="aperture"><div class="ph__in"><img src="https://images.unsplash.com/photo-1638456687252-e10829f12343?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8YmVkcm9vbSUyMHRlcnJhY290dGElMjBmbG9vcnxlbnwxfDB8fHwxNzkxMzgxMjkyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=550&amp;q=60" alt="A small barred window in a lime-plastered wall beside a terracotta parapet in low sun" width="1600" height="1186" loading="lazy"></div></div>
       <figcaption class="m-text-4">2019 · Restored by masons from the town in lime and old roof tiles</figcaption>
     </figure>
   </div>
@@ -796,12 +789,12 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 <!-- rooms: a held full-screen stage of three room kinds: the next panel wipes in over the previous one while the heading line of room names slides and lights the current one (animation: scene:rooms) -->
-<section id="rooms" class="rooms" data-8b-section="rooms">
+<section id="rooms" class="rooms" data-site-section="rooms">
   <p class="m-text-3 rooms__lede">Eleven rooms, no two alike, in three kinds of quiet.</p>
   <div class="rooms__track">
     <div class="rooms__stage">
-      <h2 class="m-text-2 rooms__line"><span class="rooms__name" data-8b-box="rooms-name-1@section">The sea rooms,</span> <span class="rooms__name" data-8b-box="rooms-name-2@section">the harbour rooms,</span> <span class="rooms__name" data-8b-box="rooms-name-3@section">the tower.</span></h2>
-      <div class="rooms__panels" data-8b-items data-8b-fixed="3">
+      <h2 class="m-text-2 rooms__line"><span class="rooms__name" data-site-box="rooms-name-1@section">The sea rooms,</span> <span class="rooms__name" data-site-box="rooms-name-2@section">the harbour rooms,</span> <span class="rooms__name" data-site-box="rooms-name-3@section">the tower.</span></h2>
+      <div class="rooms__panels" data-site-items data-site-fixed="3">
         <article class="rooms__panel">
           <div class="rooms__ph"><picture><source media="(max-width: 640px)" srcset="https://images.unsplash.com/photo-1783176337084-b1a3142cc55f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8YmVkJTIwYnklMjB0aGUlMjB3aW5kb3clMjBzZWF8ZW58MXwwfHx8MTc5MTM4MTI2MHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=640&amp;h=1386&amp;q=60" width="640" height="1386"><img src="https://images.unsplash.com/photo-1783176337084-b1a3142cc55f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8YmVkJTIwYnklMjB0aGUlMjB3aW5kb3clMjBzZWF8ZW58MXwwfHx8MTc5MTM4MTI2MHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1600&amp;q=60" alt="A long window seat with white cushions under a wide window onto the open sea at dusk" width="1600" height="1092" loading="lazy"></picture></div>
           <div class="rooms__facts m-surface">
@@ -843,12 +836,12 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         </article>
       </div>
     </div>
-  <span class="mark rooms-mark-1" data-8b-motion="mark" data-8b-enter="25% toggle" style="top: 25%" aria-hidden="true" hidden></span><span class="mark rooms-mark-2" data-8b-motion="mark" data-8b-enter="75% toggle" style="top: 75%" aria-hidden="true" hidden></span></div>
+  <span class="mark rooms-mark-1" data-site-motion="mark" data-site-enter="25% toggle" style="top: 25%" aria-hidden="true" hidden></span><span class="mark rooms-mark-2" data-site-motion="mark" data-site-enter="75% toggle" style="top: 75%" aria-hidden="true" hidden></span></div>
 </section>
 <!-- hours: six hours of the day as tall rows; the whole section takes each hour's colour as it reaches the middle of the screen (animation: scene:hours) -->
-<section id="hours" class="hours" data-8b-section="hours">
-  <h2 class="m-text-2 hours__title" data-8b-motion="tide" data-8b-split="lines">A day kept by the sea</h2>
-  <ol class="hours__list" data-8b-items>
+<section id="hours" class="hours" data-site-section="hours">
+  <h2 class="m-text-2 hours__title" data-site-motion="tide" data-site-split="lines">A day kept by the sea</h2>
+  <ol class="hours__list" data-site-items>
     <li class="hours__row" style="--hours-ground: var(--color-1); --hours-ink: var(--color-2)">
       <time class="m-text-4 hours__time" datetime="07:00">07:00</time>
       <p class="m-text-2 hours__what">The shutters open</p>
@@ -882,22 +875,22 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </ol>
 </section>
 <!-- table: a large held photo beside a text column: four meals, two photos, the cook's quote and a booking button (animation: scene:table) -->
-<section id="table" class="table" data-8b-section="table">
+<section id="table" class="table" data-site-section="table">
   <div class="table__held">
-    <div class="ph" data-8b-motion="drift"><div class="ph__in"><img src="https://images.unsplash.com/photo-1772352214475-12f9a75618d8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8YnJlYWtmYXN0JTIwdGFibGUlMjB0ZXJyYWNlJTIwc2VhfGVufDF8MHx8fDE3OTEzODEzNDh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1600&amp;q=60" alt="A wooden table and chairs on a terrace above the sea, waves breaking on the beach below" width="1600" height="1067" loading="lazy"></div></div>
+    <div class="ph" data-site-motion="drift"><div class="ph__in"><img src="https://images.unsplash.com/photo-1772352214475-12f9a75618d8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8YnJlYWtmYXN0JTIwdGFibGUlMjB0ZXJyYWNlJTIwc2VhfGVufDF8MHx8fDE3OTEzODEzNDh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1600&amp;q=60" alt="A wooden table and chairs on a terrace above the sea, waves breaking on the beach below" width="1600" height="1067" loading="lazy"></div></div>
   </div>
   <div class="table__col">
-    <h2 class="m-text-2 table__title" data-8b-motion="tide" data-8b-split="lines">Lunch is what the boats bring</h2>
+    <h2 class="m-text-2 table__title" data-site-motion="tide" data-site-split="lines">Lunch is what the boats bring</h2>
     <p class="m-text-3">The kitchen writes the menu at ten, after the mole. Breakfast is long, dinner is late, and both keep the house's own time.</p>
-    <ol class="table__menu" data-8b-items>
+    <ol class="table__menu" data-site-items>
       <li><span class="m-text-4">Breakfast · 7:30 to noon</span><p class="m-text">Ricotta and figs, bread from Via del Forno, eggs however you ask, coffee until you stop.</p></li>
       <li><span class="m-text-4">Lunch · from 13:00</span><p class="m-text">Two dishes from the morning's catch, a salad from the hill, bread for the oil.</p></li>
       <li><span class="m-text-4">Aperitivo · 18:30, roof</span><p class="m-text">Cold white from the cellar, olives, courgette flowers fried to order.</p></li>
       <li><span class="m-text-4">Dinner · 20:30, the mole</span><p class="m-text">Four courses, one sitting, eleven tables. Guests of the house first; the harbour may book what is left.</p></li>
     </ol>
     <div class="table__pair">
-      <div class="ph" data-8b-motion="aperture"><div class="ph__in"><img src="https://images.unsplash.com/photo-1773417461034-75e751de40ba?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Z3JpbGxlZCUyMGZpc2glMjBsdW5jaHxlbnwxfDB8fHwxNzkxMzgxMzQ5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=540&amp;q=60" alt="A whole roasted fish with lemon slices, potatoes and grilled courgette" width="1600" height="1200" loading="lazy"></div></div>
-      <div class="ph" data-8b-motion="aperture"><div class="ph__in"><img src="https://images.unsplash.com/photo-1790618785801-69c68c4d70e7?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8ZXNwcmVzc28lMjBjdXAlMjBtb3JuaW5nJTIwbGlnaHR8ZW58MXwwfHx8MTc5MTM4MTM1MXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=580&amp;q=60" alt="A cup of coffee and a small vase of daisies on a breakfast table" width="1600" height="899" loading="lazy"></div></div>
+      <div class="ph" data-site-motion="aperture"><div class="ph__in"><img src="https://images.unsplash.com/photo-1773417461034-75e751de40ba?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Z3JpbGxlZCUyMGZpc2glMjBsdW5jaHxlbnwxfDB8fHwxNzkxMzgxMzQ5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=540&amp;q=60" alt="A whole roasted fish with lemon slices, potatoes and grilled courgette" width="1600" height="1200" loading="lazy"></div></div>
+      <div class="ph" data-site-motion="aperture"><div class="ph__in"><img src="https://images.unsplash.com/photo-1790618785801-69c68c4d70e7?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8ZXNwcmVzc28lMjBjdXAlMjBtb3JuaW5nJTIwbGlnaHR8ZW58MXwwfHx8MTc5MTM4MTM1MXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=580&amp;q=60" alt="A cup of coffee and a small vase of daisies on a breakfast table" width="1600" height="899" loading="lazy"></div></div>
     </div>
     <blockquote class="table__quote">
       <p class="m-text-3">“I write the menu when I know what came in. Before ten, nobody can tell you what lunch is.”</p>
@@ -907,9 +900,9 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 <!-- sea: four outings as plates that stack like cards: each held plate settles back, smaller and darker, while the next rises over it (animation: scene:sea) -->
-<section id="sea" class="sea" data-8b-section="sea">
-  <h2 class="m-text-2 sea__title" data-8b-motion="tide" data-8b-split="lines">Out from the mole</h2>
-  <div class="sea__stack" data-8b-items data-8b-fixed="4">
+<section id="sea" class="sea" data-site-section="sea">
+  <h2 class="m-text-2 sea__title" data-site-motion="tide" data-site-split="lines">Out from the mole</h2>
+  <div class="sea__stack" data-site-items data-site-fixed="4">
     <article class="sea__plate">
       <div class="sea__ph"><img src="https://images.unsplash.com/photo-1782179284031-6a6df0f9288b?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8d29vZGVuJTIwZmlzaGluZyUyMGJvYXQlMjBtZWRpdGVycmFuZWFufGVufDF8MHx8fDE3OTEzODEzNDh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=920&amp;q=60" alt="A white wooden fishing boat moored in clear turquoise water below a rocky shore" width="1600" height="1067" loading="lazy"></div>
       <div class="sea__text">
@@ -953,12 +946,12 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 <!-- harbour: a grid of fifteen small photos of the town around a held button; the tiles part to leave a clearing as each row passes the middle (animation: scene:harbour) -->
-<section id="harbour" class="harbour" data-8b-section="harbour">
-  <h2 class="m-text-2 harbour__title" data-8b-motion="tide" data-8b-split="lines">Around the harbour</h2>
+<section id="harbour" class="harbour" data-site-section="harbour">
+  <h2 class="m-text-2 harbour__title" data-site-motion="tide" data-site-split="lines">Around the harbour</h2>
   <p class="m-text harbour__lede">Marina di Serra is four streets deep. Everything here is ten minutes from the door, and most of it is downhill.</p>
   <div class="harbour__field">
     <div class="harbour__label"><a class="m-btn" href="#contact"><span class="m-btn__label">Ask for the harbour map</span></a></div>
-    <ul class="harbour__grid" data-8b-items>
+    <ul class="harbour__grid" data-site-items>
       <li class="harbour__tile"><figure><div class="harbour__ph"><img src="https://images.unsplash.com/photo-1765717790376-4e92a14899b7?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8ZmlzaGluZyUyMG5ldHMlMjBoYXJib3VyfGVufDF8MXx8fDE3OTEzODEzNDh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=180&amp;q=60" alt="Nets spread to dry along the quay, small boats moored beyond" width="1067" height="1600" loading="lazy"></div><figcaption class="m-text-4">Nets on the mole</figcaption></figure></li>
       <li class="harbour__tile"><figure><div class="harbour__ph"><img src="https://images.unsplash.com/photo-1782178393243-22826c58ecb5?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8ZmlzaGluZyUyMG5ldHMlMjBoYXJib3VyfGVufDF8MXx8fDE3OTEzODEzNDh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=180&amp;q=60" alt="The deck of a fishing boat piled with yellow nets and blue crates" width="1067" height="1600" loading="lazy"></div><figcaption class="m-text-4">Back at half past nine</figcaption></figure></li>
       <li class="harbour__tile"><figure><div class="harbour__ph"><img src="https://images.unsplash.com/photo-1787767296646-8bbc96b3ef8f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTB8fGZpc2hpbmclMjBuZXRzJTIwaGFyYm91cnxlbnwxfDF8fHwxNzkxMzgxMzQ4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=180&amp;q=60" alt="An old fisherman in a white vest mending red nets on the pier" width="1067" height="1334" loading="lazy"></div><figcaption class="m-text-4">Tonino and the red nets</figcaption></figure></li>
@@ -978,12 +971,12 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 <!-- faq: seven questions in native details elements beside a heading and a phone note -->
-<section id="faq" class="faq" data-8b-section="faq">
+<section id="faq" class="faq" data-site-section="faq">
   <div class="faq__intro">
-    <h2 class="m-text-2 faq__title" data-8b-motion="tide" data-8b-split="lines">Before you come</h2>
-    <p class="m-text faq__note">Anything not answered here, ask Davide at the desk or by telephone on <a data-8b-placeholder="phone" class="m-link" href="tel:+390830000000">+39 0833 000 000</a>, any day from eight to eight.</p>
+    <h2 class="m-text-2 faq__title" data-site-motion="tide" data-site-split="lines">Before you come</h2>
+    <p class="m-text faq__note">Anything not answered here, ask Davide at the desk or by telephone on <a data-site-placeholder="phone" class="m-link" href="tel:+390830000000">+39 0833 000 000</a>, any day from eight to eight.</p>
   </div>
-  <div class="faq__list" data-8b-items>
+  <div class="faq__list" data-site-items>
     <details class="faq__item"><summary class="m-btn-3"><span class="m-btn-3__label">When are check-in and check-out?</span><span class="m-btn-3__icon" aria-hidden="true"></span></summary><p class="m-text faq__answer">Rooms are ready from two in the afternoon. Leave when the ferry or the train suits you; bags wait on the ground floor as long as you need.</p></details>
     <details class="faq__item"><summary class="m-btn-3"><span class="m-btn-3__label">Where do we leave the car?</span><span class="m-btn-3__icon" aria-hidden="true"></span></summary><p class="m-text faq__answer">The old town is closed to cars. Leave yours at the station car park for €12 a day; we collect you and your bags with the hand cart, which is quicker than it sounds.</p></details>
     <details class="faq__item"><summary class="m-btn-3"><span class="m-btn-3__label">Can we bring children or a dog?</span><span class="m-btn-3__icon" aria-hidden="true"></span></summary><p class="m-text faq__answer">Children are welcome in the harbour rooms and the tower. Well-mannered dogs stay in the harbour rooms for €20 a night.</p></details>
@@ -994,10 +987,10 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </div>
 </section>
 <!-- guestbook: one huge guest-book sentence that closes up from its two halves, with the guests' names (animation: scene:guestbook) -->
-<section id="guestbook" class="guestbook" data-8b-section="guestbook">
+<section id="guestbook" class="guestbook" data-site-section="guestbook">
   <figure class="guestbook__entry">
     <blockquote class="m-text-2 guestbook__quote">
-      <p><span class="guestbook__line" data-8b-split="words">We came for</span> <span class="guestbook__line" data-8b-split="words">two nights and</span> <span class="guestbook__line" data-8b-split="words">stayed until</span> <span class="guestbook__line" data-8b-split="words">the figs</span> <span class="guestbook__line" data-8b-split="words">were ripe.</span></p>
+      <p><span class="guestbook__line" data-site-split="words">We came for</span> <span class="guestbook__line" data-site-split="words">two nights and</span> <span class="guestbook__line" data-site-split="words">stayed until</span> <span class="guestbook__line" data-site-split="words">the figs</span> <span class="guestbook__line" data-site-split="words">were ripe.</span></p>
     </blockquote>
     <figcaption class="guestbook__sign">
       <h2 class="m-text-4">From the guest book</h2>
@@ -1006,23 +999,23 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   </figure>
 </section>
 <!-- contact: a heading, an aperture photo, address lines and three ways to arrive, beside a stay request form -->
-<section id="contact" class="contact" data-8b-section="contact">
+<section id="contact" class="contact" data-site-section="contact">
   <div class="contact__intro">
-    <h2 class="m-text-2 contact__title" data-8b-motion="tide" data-8b-split="lines">Write to the house</h2>
+    <h2 class="m-text-2 contact__title" data-site-motion="tide" data-site-split="lines">Write to the house</h2>
     <p class="m-text-3">Tell us your dates and the kind of quiet you are after. Rosa or Davide answers within a day.</p>
-    <div class="ph contact__ph" data-8b-motion="aperture"><div class="ph__in"><img src="https://images.unsplash.com/photo-1664546046715-e039cfce393a?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8d29vZGVuJTIwZmlzaGluZyUyMGJvYXQlMjBtZWRpdGVycmFuZWFufGVufDF8MHx8fDE3OTEzODEzNDh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=660&amp;q=60" alt="A fishing boat at anchor on still water under a pink evening sky" width="1600" height="1067" loading="lazy"></div></div>
+    <div class="ph contact__ph" data-site-motion="aperture"><div class="ph__in"><img src="https://images.unsplash.com/photo-1664546046715-e039cfce393a?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8d29vZGVuJTIwZmlzaGluZyUyMGJvYXQlMjBtZWRpdGVycmFuZWFufGVufDF8MHx8fDE3OTEzODEzNDh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=660&amp;q=60" alt="A fishing boat at anchor on still water under a pink evening sky" width="1600" height="1067" loading="lazy"></div></div>
     <dl class="contact__lines">
       <dt class="m-text-4">Address</dt><dd>Example Mole 1, Marina di Serra</dd>
-      <dt class="m-text-4">Telephone</dt><dd><a data-8b-placeholder="phone" class="m-link" href="tel:+390830000000">+39 0833 000 000</a></dd>
-      <dt class="m-text-4">Email</dt><dd><a data-8b-placeholder="email" class="m-link" href="mailto:stay@ostro.example">stay@ostro.example</a></dd>
+      <dt class="m-text-4">Telephone</dt><dd><a data-site-placeholder="phone" class="m-link" href="tel:+390830000000">+39 0833 000 000</a></dd>
+      <dt class="m-text-4">Email</dt><dd><a data-site-placeholder="email" class="m-link" href="mailto:stay@ostro.example">stay@ostro.example</a></dd>
     </dl>
-    <ul class="contact__ways" data-8b-items>
+    <ul class="contact__ways" data-site-items>
       <li><span class="m-text-4">By train</span><p class="m-text">Serra station, then eight minutes on foot down Via del Forno. We meet you with the hand cart.</p></li>
       <li><span class="m-text-4">By ferry</span><p class="m-text">The morning boat from the islands lands four minutes from the door.</p></li>
       <li><span class="m-text-4">By car</span><p class="m-text">Leave it at the station car park; the old town is closed to traffic.</p></li>
     </ul>
   </div>
-  <form data-8b-placeholder="form" class="contact__form m-surface" action="#" method="post" data-sent="Thank you. Your request is with Rosa; expect a letter within a day.">
+  <form data-site-placeholder="form" class="contact__form m-surface" action="#" method="post" data-sent="Thank you. Your request is with Rosa; expect a letter within a day.">
     <p class="m-text-3">A request for a stay</p>
     <label class="m-field"><span class="m-field__label">Arriving</span><input class="m-field__input" name="arrive" type="date" required></label>
     <label class="m-field"><span class="m-field__label">Leaving</span><input class="m-field__input" name="leave" type="date" required></label>
@@ -1039,9 +1032,9 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 </section>
 </main>
 <!-- footer: a letter sign-up, page links, contact links, a very wide wordmark that opens from a window and a base line (animation: scene:footer) -->
-<footer id="footer" class="footer" data-8b-section="footer">
+<footer id="footer" class="footer" data-site-section="footer">
   <div class="footer__top">
-    <form data-8b-placeholder="form" class="footer__news" action="#" method="post" data-sent="Thank you. The next letter leaves the harbour in spring.">
+    <form data-site-placeholder="form" class="footer__news" action="#" method="post" data-sent="Thank you. The next letter leaves the harbour in spring.">
       <p class="m-text-3">Letters from the harbour, four a year.</p>
       <div class="footer__news-row">
         <label class="m-field"><span class="m-field__label">Email</span><input class="m-field__input" name="email" type="email" autocomplete="email" required></label>
@@ -1060,22 +1053,22 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     <div class="footer__col">
       <p class="m-text-4">Find us</p>
       <a class="m-link" href="#contact">Example Mole 1</a>
-      <a data-8b-placeholder="phone" class="m-link" href="tel:+390830000000">+39 0833 000 000</a>
-      <a data-8b-placeholder="email" class="m-link" href="mailto:stay@ostro.example">stay@ostro.example</a>
-      <a data-8b-placeholder="social" class="m-link" href="https://www.instagram.com/">Instagram</a>
+      <a data-site-placeholder="phone" class="m-link" href="tel:+390830000000">+39 0833 000 000</a>
+      <a data-site-placeholder="email" class="m-link" href="mailto:stay@ostro.example">stay@ostro.example</a>
+      <a data-site-placeholder="social" class="m-link" href="https://www.instagram.com/">Instagram</a>
     </div>
   </div>
   <p class="footer__mark" style="--len:5" aria-hidden="true">Ostro</p>
-  <div class="footer__base m-text-4"><span>Hotel Ostro · open from March to November</span><span>© 2026 Hotel Ostro · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></span></div>
+  <div class="footer__base m-text-4"><span>Hotel Ostro · open from March to November</span><span>© 2026 Hotel Ostro</span></div>
 </footer>
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1090,17 +1083,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1118,15 +1111,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1166,8 +1159,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1179,11 +1172,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1230,22 +1223,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1256,10 +1249,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -1268,14 +1261,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
